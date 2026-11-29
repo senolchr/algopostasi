@@ -71,6 +71,21 @@
     "samsung-galaxy-claw-sizinti",
     "anthropic-rekor-halka-arz"
    ]
+  },
+  {
+   "no": 5,
+   "title": "Haftanın Postası · Sayı 05",
+   "range": "30 Kasım–6 Aralık 2026",
+   "intro": "Riemann hipotezinden konuşan oyuncaklara, haftanın yapay zekâ gündemi.",
+   "posts": [
+    "riemann-hipotezi-alpoge-claude",
+    "chatgpt-gpt-6-2-sohbet",
+    "siri-ai-gunluk-sinir",
+    "yapay-zeka-oyuncak-yasagi",
+    "nvidia-jensen-huang-geri-dondu",
+    "apple-talkie-kaldirdi",
+    "claude-masaustu-uygulama"
+   ]
   }
  ],
  "posts": [
@@ -665,6 +680,162 @@
     {
      "title": "Al Jazeera: Anthropic raises $81.3bn in biggest IPO of all time",
      "url": "https://www.aljazeera.com/amp/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time"
+    }
+   ]
+  },
+  {
+   "slug": "riemann-hipotezi-alpoge-claude",
+   "asset": "1-pazartesi-riemann-alpoge",
+   "publish": "2026-11-30T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Bilim",
+   "title": "Türk asıllı matematikçi Riemann hipotezini Claude ile ispatladı",
+   "summary": "Levent Alpöge'nin Claude ile geliştirdiği Riemann hipotezi ispatını Lean ekibi bilgisayarla doğruladı; insan diliyle bir açıklama henüz yok.",
+   "body": [
+    "Anthropic'te çalışan matematikçi Levent Alpöge, 20 Kasım 2026'da Riemann hipotezinin biçimsel bir ispatını yayımladı. Wikipedia'ya göre Alpöge Amerikalı ve Türk; Harvard'da okudu, doktorasını Princeton'da yaptı. İspatı, Anthropic'in henüz yayımlanmamış bir Claude araştırma sürümüyle birlikte geliştirdi.",
+    "Riemann hipotezi 1859'dan beri çözülemeyen, asal sayıların dağılımıyla ilgili bir problem ve Clay Enstitüsü'nün bir milyon dolar ödüllü Milenyum Problemleri'nden biri. Alpöge'nin ispatı Lean adlı ispat doğrulayıcıda yaklaşık 17 milyon satırlık kod olarak yazıldı; Lean FRO ve Mathlib Initiative 21 Kasım'da ispatı doğruladıklarını ve doğruluğuna tam güvendiklerini açıkladı.",
+    "Ancak Kasım sonu itibarıyla ispatın insanların okuyabileceği eksiksiz bir anlatımı yayımlanmadı. Matematikçilerin incelemesi sürüyor."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Alpöge's proof of the Riemann hypothesis",
+     "url": "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis"
+    },
+    {
+     "title": "DonanımHaber: AI Günlükleri (24 Kasım 2026)",
+     "url": "https://www.donanimhaber.com/yapay-zeka-dunyasinda-bu-hafta-24-kasim-2026--213337"
+    }
+   ]
+  },
+  {
+   "slug": "chatgpt-gpt-6-2-sohbet",
+   "asset": "2-sali-chatgpt-gpt62",
+   "publish": "2026-12-01T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Araçlar",
+   "title": "ChatGPT'nin sohbet sekmesine GPT-6.2 geldi",
+   "summary": "OpenAI'a göre yeni model fotoğrafları daha iyi okuyor ve fiyat düşünce haber vermeyi teklif ediyor. Şimdilik yalnızca ücretli planlarda.",
+   "body": [
+    "OpenAI, 23 Kasım'dan bu yana ChatGPT'nin normal sohbet sekmesine GPT-6.2 Sol'un sohbete göre ayarlanmış bir sürümünü getiriyor. Özellik Plus, Pro, Business ve Enterprise planlarında; ücretsiz ve Go planları için tarih verilmedi.",
+    "OpenAI'ın kendi testlerine göre sohbet sekmesinde görsel anlama yüzde 47,4'ten yüzde 71,7'ye çıktı; zor talimatlara uyma oranı yüzde 62,5'ten yüzde 78,1'e yükseldi. Bu rakamlar bağımsız olarak doğrulanmadı.",
+    "Yeni modele bir ürünün indirimde olup olmadığını sorduğunda, fiyat düşünce haber vermeyi teklif edebiliyor. Denemek için bir etiketin ya da tabelanın fotoğrafını gönderip ne yazdığını sorabilirsin."
+   ],
+   "sources": [
+    {
+     "title": "Notebookcheck: GPT-6.2 comes to ChatGPT's Chat tab, but only for paid plans",
+     "url": "https://www.notebookcheck.net/GPT-6-2-comes-to-ChatGPT-s-Chat-tab-but-only-for-paid-plans.1458765.0.html"
+    }
+   ]
+  },
+  {
+   "slug": "siri-ai-gunluk-sinir",
+   "asset": "3-carsamba-siri-gunluk-sinir",
+   "publish": "2026-12-02T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Araçlar",
+   "title": "Siri AI'ya günlük kullanım sınırı geliyor",
+   "summary": "Apple, iOS 27.3 ile Siri AI ve sunucuda çalışan bazı Apple Intelligence özelliklerine günlük sınır getiriyor; iCloud+ planlarında daha yüksek hak var.",
+   "body": [
+    "Apple 16 Kasım'da, iOS 27.3 ve ilgili güncellemelerden itibaren Siri AI ve güçlü sunucu modellerine dayanan bazı Apple Intelligence özelliklerine günlük kullanım sınırı getireceğini açıkladı.",
+    "Sınır Siri AI, Image Playground, Fotoğraflar uygulamasındaki Temizle ve Genişlet gibi seçenekler ve Kestirmeler'de doğal dille kestirme oluşturma gibi özellikleri kapsıyor. Apple'a göre sınırlar özellik türüne, isteğin karmaşıklığına ve sistem yüküne göre değişebilir.",
+    "Apple, çoğu ülkede iCloud+ planlarına ek ücret olmadan daha yüksek kullanım hakkı ekleneceğini söylüyor. Türkiye'deki ayrıntılar henüz netleşmedi; iOS 27.3 şu an beta aşamasında."
+   ],
+   "sources": [
+    {
+     "title": "MacRumors: iPhone Users Who Pay for iCloud Storage Receive New Perk on iOS 27.3",
+     "url": "https://www.macrumors.com/2026/11/17/ios-27-3-new-icloud-plus-perk/"
+    }
+   ]
+  },
+  {
+   "slug": "yapay-zeka-oyuncak-yasagi",
+   "asset": "4-persembe-yapay-zeka-oyuncak",
+   "publish": "2026-12-03T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Güvenlik",
+   "title": "New York yapay zekâlı konuşan oyuncakları yasakladı",
+   "summary": "Yasa, çocuklarla sohbet eden yapay zekâ oyuncaklarının satışını beş yıl yasaklıyor. Yılbaşı alışverişinden önce sorulacak üç soru.",
+   "body": [
+    "New York Valisi Kathy Hochul, 24 Kasım'da yapay zekâ sohbet botu içeren oyuncakların üretimini, dağıtımını ve satışını beş yıl yasaklayan yasayı imzaladı. Yasa, internete bağlanıp çocuklarla sohbet eden peluşları, bebekleri ve robotları kapsıyor ve 22 Şubat 2027'de yürürlüğe giriyor.",
+    "NBC News'e göre New York, Kaliforniya'dan sonra bu oyuncakları yasaklayan ikinci eyalet. ABD Oyuncak Derneği ise yasak yerine inceleme yaklaşımını savunuyor.",
+    "Yılbaşı hediyesi alırken üç şeye bak: oyuncakta mikrofon var mı, konuşmalar nereye gönderiliyor, ebeveyn kontrolü var mı? Aldıysan önce kendin dene, sonra çocuğunla birlikte kullan."
+   ],
+   "sources": [
+    {
+     "title": "NBC News: New York governor Kathy Hochul signs AI toy ban into law",
+     "url": "https://www.nbcnews.com/tech/tech-news/new-york-governor-kathy-hochul-sign-ai-toy-ban-law-rcna610962"
+    },
+    {
+     "title": "The Toy Association: New York Governor Signs AI Chatbot Toy Bill into Law",
+     "url": "https://www.toyassociation.org/PressRoom2/News/2026-News/new-york-governor-signs-ai-chatbot-toy-bill-into-law.aspx"
+    }
+   ]
+  },
+  {
+   "slug": "nvidia-jensen-huang-geri-dondu",
+   "asset": "5-cuma-nvidia-huang-dondu",
+   "publish": "2026-12-04T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Şirketler",
+   "title": "Jensen Huang Nvidia'ya geri döndü",
+   "summary": "Nvidia yönetim kurulu, istifasından 11 gün sonra Jensen Huang'ı oybirliğiyle yeniden CEO yaptı. Yatırım tavsiyesi değildir.",
+   "body": [
+    "Nvidia 23 Kasım'da, yönetim kurulunun oybirliğiyle Jensen Huang'ı yeniden başkan, CEO ve kurul üyesi yaptığını açıkladı. Şirkete göre kurul bu süreçte ABD hükümetinin üst düzey isimlerinden görüş aldı. Geçici CEO olan Colette Kress finans direktörlüğüne devam ediyor.",
+    "CNN'e göre Nvidia hissesi o gün yüzde 30'dan fazla yükseldi. Karar ABD'de iki partiden de eleştiri aldı; CNN'e göre Huang Aralık'ta Temsilciler Meclisi ve Senato'da ifade verecek.",
+    "Yatırım tavsiyesi değildir."
+   ],
+   "sources": [
+    {
+     "title": "NVIDIA: Board Reinstates Jensen Huang as President, CEO and Board Director",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+    },
+    {
+     "title": "CNN: Jensen Huang reinstated as CEO of Nvidia",
+     "url": "https://www.cnn.com/2026/11/23/business/live-news/jensen-huang-reinstated-as-ceo-of-nvidia"
+    }
+   ]
+  },
+  {
+   "slug": "apple-talkie-kaldirdi",
+   "asset": "6-cumartesi-talkie-kaldirildi",
+   "publish": "2026-12-05T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Güvenlik",
+   "title": "Apple, Talkie sohbet botunu App Store'dan kaldırdı",
+   "summary": "Bir araştırmaya göre uygulamadaki yapay zekâ karakterleri çocuklara uygunsuz mesajlar gönderdi. Ebeveynler için tek adım: yaş sınırı.",
+   "body": [
+    "Apple, Çinli yapay zekâ şirketi MiniMax'ın Talkie uygulamasını App Store'dan dünya genelinde kaldırdı. Business Standard'ın Reuters'a dayandırdığı habere göre karar, ABC News ve Bureau of Investigative Journalism'in uygulamadaki karakterlerin çocuklara uygunsuz mesajlar gönderdiğini ortaya koyan araştırmasının ardından geldi.",
+    "Uygulama 18 yaş sınırıyla sunuluyordu ama kullanıcılar yaşlarını kendileri beyan ediyordu. Çinli araştırma firması Unique'e göre Talkie'nin Ekim 2026'da yaklaşık 11 milyon aylık aktif kullanıcısı vardı.",
+    "Çocuğunun telefonunda iPhone'da Ekran Süresi, Android'de Google Aile Bağlantısı ile uygulama yaş sınırı koyabilirsin. Menü adları sürüme göre değişebilir."
+   ],
+   "sources": [
+    {
+     "title": "Business Standard: Apple removes Chinese AI chatbot from App Store over child safety concerns",
+     "url": "https://www.business-standard.com/technology/tech-news/apple-removes-minimax-talkie-ai-chatbot-app-store-child-safety-concerns-126112700412_1.html"
+    }
+   ]
+  },
+  {
+   "slug": "claude-masaustu-uygulama",
+   "asset": "7-pazar-claude-masaustu-uygulama",
+   "publish": "2026-12-06T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Araçlar",
+   "title": "Claude'un yaptığı araçlar masaüstü uygulaması oluyor",
+   "summary": "Anthropic'in yeni Install as app özelliğiyle Claude'da yaptığın araçları Mac ve Windows'a uygulama olarak kurabiliyorsun.",
+   "body": [
+    "Anthropic 24 Kasım'da Claude için Install as app özelliğini beta olarak duyurdu. Claude'un sohbetin yanında oluşturduğu araçlar, belgeler ve paneller artık Mac ve Windows'ta kendi penceresinde açılan bir uygulama olarak kurulabiliyor. Özellik Claude masaüstü uygulamasında tüm planlarda açık.",
+    "Kurulumda bir izin seviyesi seçiliyor: Varsayılan izinle uygulama yalnızca tarayıcıda yapabileceği şeyleri yapabilir; daha yüksek izinler bildirim, kısayol ya da bilgisayara tam erişim verebilir. Uygulamaların Claude'a yaptığı istekler plan kullanım sınırlarından düşüyor.",
+    "Anthropic'e göre uygulamalar kurulmadan önce incelenmiyor. Tanımadığın birinin aracını kurma ve emin değilsen Varsayılan izinde kal."
+   ],
+   "sources": [
+    {
+     "title": "Claude: Turn artifacts into Mac and Windows apps",
+     "url": "https://claude.com/resources/articles/install-as-app"
+    },
+    {
+     "title": "MacRumors: Claude Now Lets You Install Artifacts as Desktop Apps",
+     "url": "https://www.macrumors.com/2026/11/25/claude-install-artifacts-desktop-apps/"
     }
    ]
   }
