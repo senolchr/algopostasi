@@ -86,6 +86,21 @@
     "apple-talkie-kaldirdi",
     "claude-masaustu-uygulama"
    ]
+  },
+  {
+   "no": 6,
+   "title": "Haftanın Postası · Sayı 06",
+   "range": "7–13 Aralık 2026",
+   "intro": "Kapanan özel GPT'lerden yerli yapay zekâ BİLGE'ye, haftanın yapay zekâ gündemi.",
+   "posts": [
+    "ozel-gpt-11-aralik-kapaniyor",
+    "google-arama-yapay-zeka-egitim-ayari",
+    "yapay-zeka-sifreleme-acik-buldu",
+    "gemini-4-live-translate-anlik-ceviri",
+    "bilge-yerli-yapay-zeka-aciliyor",
+    "character-ai-sohbet-verisi-satis",
+    "instagram-yapay-zeka-etiketi"
+   ]
   }
  ],
  "posts": [
@@ -836,6 +851,174 @@
     {
      "title": "MacRumors: Claude Now Lets You Install Artifacts as Desktop Apps",
      "url": "https://www.macrumors.com/2026/11/25/claude-install-artifacts-desktop-apps/"
+    }
+   ]
+  },
+  {
+   "slug": "ozel-gpt-11-aralik-kapaniyor",
+   "asset": "1-pazartesi-ozel-gpt-kapaniyor",
+   "publish": "2026-12-07T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Araçlar",
+   "title": "ChatGPT'de özel GPT'ler 11 Aralık'ta kapanıyor",
+   "summary": "OpenAI özel GPT'leri tüm planlarda emekliye ayırıyor; yerlerine eklentiler geliyor. Kendi GPT'ni kaybetmeden taşıyabilirsin.",
+   "body": [
+    "OpenAI'ın yardım sayfasına göre özel GPT'ler 11 Aralık 2026'da emekliye ayrılıyor ve değişiklik tüm ChatGPT planlarını kapsıyor. FedRAMP çalışma alanları ve onaylı erteleme alan bazı Enterprise çalışma alanları için tarih 28 Şubat 2027.",
+    "Kendi oluşturduğun bir GPT'yi korumak için My GPTs bölümünde ilgili GPT'yi seçip Migrate to plugin seçeneğini kullanabilirsin. Taşıma, GPT'nin en son yayımlanmış sürümünü kullanıyor: talimatlar bir beceriye dönüşüyor, bilgi dosyaları referans dosyası olarak kopyalanıyor. Taslaklar, seçili model ve özel eylemler taşınmıyor; yeni eklenti önce gizli olarak başlıyor. OpenAI, taşıma seçeneğinin her hesapta aynı gün açılmayabileceğini belirtiyor.",
+    "Başkasının GPT'sini kullanıyorsan taşıma yapman gerekmiyor. Özel GPT'lerle yaptığın eski sohbetler emeklilikten sonra da erişilebilir kalıyor."
+   ],
+   "sources": [
+    {
+     "title": "OpenAI: Custom GPT retirement and migration FAQ",
+     "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+    },
+    {
+     "title": "ShiftDelete.Net: ChatGPT özel GPT'ler 11 Aralık'ta kapanıyor",
+     "url": "https://shiftdelete.net/chatgpt-ozel-gpt-kapaniyor-eklentiye-tasima"
+    }
+   ]
+  },
+  {
+   "slug": "google-arama-yapay-zeka-egitim-ayari",
+   "asset": "2-sali-google-egitim-ayari",
+   "publish": "2026-12-08T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Gizlilik",
+   "title": "Google aramalarının yapay zekâ eğitimine gitmesini kapatabileceksin",
+   "summary": "Google'ın yeni ayarıyla arama geçmişini açık tutup gelecekteki etkinliğinin üretken yapay zekâ eğitiminde kullanılmasını kapatabiliyorsun.",
+   "body": [
+    "Google 30 Kasım'da Arama hizmetleri geçmişi için yeni bir model eğitimi kontrolü duyurdu. Google'a göre bu ayarla geçmişini açık tutarken Google Arama, Haritalar ve Alışveriş gibi hizmetlerdeki gelecekteki etkinliğinin üretken yapay zekâ modellerini eğitmek için kullanılmasını kapatabiliyorsun.",
+    "Daha önce bunun tek yolu arama geçmişini tamamen kapatmaktı. Ayar myactivity.google.com adresindeki Arama hizmetleri ayarlarında yer alıyor ve Google'a göre önümüzdeki aylarda dünya genelinde kademeli olarak açılıyor; henüz görmüyorsan birkaç hafta sonra tekrar bak.",
+    "Google'ın duyurusu daha önce eğitimde kullanılmış verilerle ilgili bir açıklama içermiyor."
+   ],
+   "sources": [
+    {
+     "title": "Google: Search Services History controls",
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
+    {
+     "title": "Webrazzi: Google, kullanıcı verilerinin yapay zekâ eğitiminde kullanılmasına yönelik politikasını değiştiriyor",
+     "url": "https://webrazzi.com/2026/12/01/google-kullanici-verilerinin-yapay-zeka-egitiminde-kullanilmasina-yonelik-politikasini-degistiriyor/"
+    }
+   ]
+  },
+  {
+   "slug": "yapay-zeka-sifreleme-acik-buldu",
+   "asset": "3-carsamba-sifreleme-alarmi",
+   "publish": "2026-12-09T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Güvenlik",
+   "title": "Yapay zekâ internetin şifrelemesinde zayıflık buldu",
+   "summary": "OpenAI ve Anthropic, yayımlanmamış modellerini test ederken bazı şifreleme yöntemlerinde zayıflık buldu. Şirketlere göre acil bir tehdit yok.",
+   "body": [
+    "OpenAI ve Anthropic 5 Aralık'ta yayımladıkları ortak açıklamada, yayımlanmamış modellerini test ederken internetin korunmasında kullanılan bazı şifreleme yöntemlerinde ayrı ayrı zayıflıklar bulduklarını söyledi. Şirketlere göre zayıflıklar altta yatan matematikte her zaman vardı; NIST'in kuantum sonrası standartlarını etkilemiyor ve kamu için acil bir tehdit oluşturmuyor.",
+    "Bulgular ABD hükümetine bildirildi. OpenAI, Anthropic, Amazon, Apple, Cloudflare, Google, Microsoft ve Oracle, kuantuma dayanıklı şifrelemeye geçişin hızlandırılması çağrısını destekledi. OpenAI ve Anthropic kendi sistemlerini 2027'nin ilk yarısına kadar kuantum sonrası şifrelemeye taşımayı planlıyor.",
+    "Sıradan kullanıcı için en önemli adım telefonu, bilgisayarı ve tarayıcıyı güncel tutmak: yeni şifreleme yöntemlerine geçiş güncellemelerle gelecek."
+   ],
+   "sources": [
+    {
+     "title": "OpenAI: Joint statement on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+     "title": "Webrazzi: Yapay Zeka Gündemi #71",
+     "url": "https://webrazzi.com/2026/12/04/yapay-zeka-gundemi-71/"
+    }
+   ]
+  },
+  {
+   "slug": "gemini-4-live-translate-anlik-ceviri",
+   "asset": "4-persembe-gemini-canli-ceviri",
+   "publish": "2026-12-10T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Araçlar",
+   "title": "Gemini 4 Live Translate: 70'ten fazla dilde anlık sesli çeviri",
+   "summary": "Google'ın yeni modeli Google Çeviri uygulamasında konuşmayı anlık çeviriyor ve çeviriyi konuşanın ses özelliklerini koruyarak okuyor.",
+   "body": [
+    "Google 2 Aralık'ta Gemini 4 Live ve Gemini 4 Live Translate'i tanıttı. Google'a göre Live Translate 70'ten fazla dilde anlık sesli çeviri yapıyor ve konuşanın ses özelliklerini koruyor. Özellik Android ve iOS'taki Google Çeviri uygulamasında dünya genelinde açılıyor ve herhangi bir kulaklıkla çalışıyor.",
+    "Gemini 4 Live ise Gemini uygulamasındaki Gemini Live'a geliyor. Google'a göre model ilk sesli yanıtını 0,39 saniyede veriyor. Google Meet'teki konuşma çevirisi uygun Google AI aboneleri için.",
+    "Google'ın duyurusunda Türkçe ayrıca anılmıyor; Türkçe çeviriyi uygulamada kendin denemen gerekiyor."
+   ],
+   "sources": [
+    {
+     "title": "Google: Gemini 4 Live and Gemini 4 Live Translate",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+     "title": "Webrazzi: Yapay Zeka Gündemi #71",
+     "url": "https://webrazzi.com/2026/12/04/yapay-zeka-gundemi-71/"
+    }
+   ]
+  },
+  {
+   "slug": "bilge-yerli-yapay-zeka-aciliyor",
+   "asset": "5-cuma-bilge-aciliyor",
+   "publish": "2026-12-11T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Türkiye",
+   "title": "Yerli yapay zekâ BİLGE kullanıma açıldı",
+   "summary": "TÜBİTAK BİLGEM'in Türkçe model ailesi BİLGE, 11 Aralık'ta bilge.gov.tr üzerinden indirilebilir modeller olarak erişime açıldı.",
+   "body": [
+    "TÜBİTAK BİLGEM'in geliştirdiği BİLGE model ailesi 11 Aralık saat 12.00'de bilge.gov.tr üzerinden erişime açılacak şekilde duyuruldu. BİLGE bir sohbet uygulaması değil: model ağırlıkları, teknik belgeler ve kullanım koşulları paylaşılıyor; geliştiriciler modelleri indirip kendi sistemlerinde çalıştırabiliyor.",
+    "Habere göre ailede sıfırdan eğitilmiş 1 ve 9 milyar parametreli temel modeller, Gemma 3 tabanlı iki 27 milyar parametreli model ve bir metin gömme modeli bulunuyor. Modeller yaklaşık 1 trilyon kelimelik Türkçe ham veriden seçilen verilerle hazırlandı.",
+    "Açıklamalara göre kullanıcıların kendi sistemlerine kurduğu modellere girdiği metinler TÜBİTAK'a gönderilmiyor. Lisans koşulları model başına değişiyor; kullanmadan önce bilge.gov.tr'deki lisans tablosuna bakmak gerekiyor."
+   ],
+   "sources": [
+    {
+     "title": "Teknoblog: TÜBİTAK Bilge model ailesi 11 Aralık'ta kullanıma açılıyor",
+     "url": "https://teknoblog.com/tubitak-bilge-model-ailesi-11-aralik-ta-kullanima-aciliyor"
+    },
+    {
+     "title": "CNBC-e: Yerli yapay zeka BİLGE için geri sayım başladı",
+     "url": "https://www.cnbce.com/yapay-zeka/yerli-yapay-zeka-bilge-icin-geri-sayim-basladi-6-soruda-merak-edilenler-g43108"
+    }
+   ]
+  },
+  {
+   "slug": "character-ai-sohbet-verisi-satis",
+   "asset": "6-cumartesi-sohbet-verisi-satis",
+   "publish": "2026-12-12T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Gizlilik",
+   "title": "İflas eden Character.AI kullanıcı verilerini satmaya hazırlanıyor",
+   "summary": "21 milyon ABD hesabının sohbet geçmişi, IP ve konum bilgileri için 10 milyon dolarlık teklif var; 42 eyalet başsavcısı itiraz etti.",
+   "body": [
+    "İflas sürecindeki Character.AI, 21 milyon ABD hesabına ait verileri satmaya hazırlanıyor. Masada, kabul edilmeden bir gün önce kurulan Smirks and Pangs Acquisition LLC adlı Delaware şirketinden 10 milyon dolarlık bir teklif var.",
+    "Satışa konu verilerde sohbet geçmişleri, IP adresleri, konum bilgileri ve bazı hesaplar için iç risk değerlendirmeleri bulunuyor; veri setinde 2,1 milyon genç kullanıcı da var. Kuzey Carolina Başsavcısı Jeff Jackson'ın öncülüğündeki 42 eyalet başsavcısı, gizlilik korumalarının sürmeyebileceği gerekçesiyle satışa itiraz etti. Satış henüz tamamlanmadı.",
+    "Ders herkes için geçerli: sohbet botlarına sağlık, adres, şifre ya da kimlik bilgisi gibi hassas bilgileri yazma."
+   ],
+   "sources": [
+    {
+     "title": "Webrazzi: İflas eden Character.AI, 21 milyon kullanıcının verilerini 10 milyon dolara satabilir",
+     "url": "https://webrazzi.com/2026/12/02/iflas-eden-character-ai-21-milyon-kullanicinin-verilerini-10-milyon-dolara-satabilir/"
+    },
+    {
+     "title": "AI Weekly, 2 Aralık 2026",
+     "url": "https://aiweekly.co/ai-news-today/edition/2026-12-02"
+    }
+   ]
+  },
+  {
+   "slug": "instagram-yapay-zeka-etiketi",
+   "asset": "7-pazar-instagram-ai-etiketi",
+   "publish": "2026-12-13T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Sosyal medya",
+   "title": "Instagram etiketsiz yapay zekâ içeriğini önermeyecek",
+   "summary": "Gerçekçi yapay zekâ fotoğraf, video ve sesleri etiketlenmezse takipçi olmayanlara önerilmiyor; tekrarlanırsa tüm profil etkileniyor.",
+   "body": [
+    "Instagram 2 Aralık'ta yapay zekâ içeriği etiketleme yaklaşımını değiştirdi. Gerçek bir fotoğraf, video ya da ses kaydıyla karıştırılabilecek kadar gerçekçi yapay zekâ içerikleri etiketlenmeli; çizgi film ve animasyon gibi açıkça stilize içerikler ile küçük yapay zekâ düzenlemeleri muaf.",
+    "Etiketlenmeyen gönderiler, içerik üreticisi etiket ekleyene kadar takipçi olmayanlara önerilmiyor. Bu tekrarlanırsa tüm profil önerilerden çıkabiliyor; etiket eklemek ise cezalandırılmıyor. Instagram, içerik sınırlandığında içerik üreticisine bildirim gönderiyor ve hata olduğunu düşünenler inceleme isteyebiliyor.",
+    "Etiket, gönderi oluşturma adımındaki AI etiketi seçeneğiyle ekleniyor. Instagram ayrıca yapay zekâ izi algıladığında paylaşmadan önce uyarı gösteriyor."
+   ],
+   "sources": [
+    {
+     "title": "Instagram Creators: Evolving our approach to labeling AI-generated content",
+     "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+    },
+    {
+     "title": "Webrazzi: Meta, gerçekçi yapay zekâ içeriklerini etiketlemeyen hesapların erişimini kısıtlayacak",
+     "url": "https://webrazzi.com/2026/12/03/meta-gercekci-yapay-zeka-iceriklerini-etiketlemeyen-hesaplarin-erisimini-kisitlayacak/"
     }
    ]
   }
