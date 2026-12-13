@@ -101,6 +101,21 @@
     "character-ai-sohbet-verisi-satis",
     "instagram-yapay-zeka-etiketi"
    ]
+  },
+  {
+   "no": 7,
+   "title": "Haftanın Postası · Sayı 07",
+   "range": "14–20 Aralık 2026",
+   "intro": "Fotoğraftan videoya, cüce gezegenden sürücüsüz arabalara, haftanın yapay zekâ gündemi.",
+   "posts": [
+    "google-fotograflar-video-olusturucu",
+    "nano-banana-3-tek-nesne-duzenleme",
+    "fazil-say-yapay-zeka-muzik-yasak",
+    "claude-cuce-gezegen-adayi",
+    "gpt-6-3-astra-ses-video",
+    "android-auto-gemini-e-posta",
+    "waymo-swiss-re-kaza-analizi"
+   ]
   }
  ],
  "posts": [
@@ -1019,6 +1034,158 @@
     {
      "title": "Webrazzi: Meta, gerçekçi yapay zekâ içeriklerini etiketlemeyen hesapların erişimini kısıtlayacak",
      "url": "https://webrazzi.com/2026/12/03/meta-gercekci-yapay-zeka-iceriklerini-etiketlemeyen-hesaplarin-erisimini-kisitlayacak/"
+    }
+   ]
+  },
+  {
+   "slug": "google-fotograflar-video-olusturucu",
+   "asset": "1-pazartesi-fotograflar-video-olusturucu",
+   "publish": "2026-12-14T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Araçlar",
+   "title": "Google Fotoğraflar fotoğraflarından tek dokunuşla video yapıyor",
+   "summary": "Google Fotoğraflar'ın yeni video oluşturucusu seçtiğin anları şablon ve müzikle videoya çeviriyor, kesimleri müziğin ritmine göre yapıyor.",
+   "body": [
+    "Google, 1 Aralık'taki Android güncellemesiyle Google Fotoğraflar'a video oluşturucuyu getirdi. Google'a göre kurgu bilgisi gerekmiyor: anlarını seçiyor, bir şablon ve müzik belirliyorsun; uygulama her geçişi müziğin ritmine göre kesiyor.",
+    "Google duyurusunda özelliğin dünya genelinde açıldığını belirtiyor. Aynı güncellemede ebeveynler için Ask Family Link adlı sohbet asistanı da var, ancak o şimdilik yalnızca ABD'de ve İngilizce.",
+    "Hangi özelliklerin cihazında açık olduğunu android.com/drop adresinden kontrol edebilirsin; menü adları sürüme göre değişebilir."
+   ],
+   "sources": [
+    {
+     "title": "Google: December Android Drop",
+     "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/"
+    },
+    {
+     "title": "Tech Advisor: Android users to get 7 new features in December",
+     "url": "https://www.techadvisor.com/article/3304592/android-users-will-get-seven-new-features-in-december.html"
+    }
+   ]
+  },
+  {
+   "slug": "nano-banana-3-tek-nesne-duzenleme",
+   "asset": "2-sali-nano-banana-3",
+   "publish": "2026-12-15T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Araçlar",
+   "title": "Nano Banana 3: Fotoğrafta yalnızca tek bir şeyi değiştir",
+   "summary": "Google'ın yeni görsel modeli bir nesneye dokunarak onu tek başına düzenlemeyi, görseli katmanlara ayırmayı ve şeffaf arka plan yapmayı sağlıyor.",
+   "body": [
+    "Google 8 Aralık'ta Nano Banana 3'ü tanıttı. Model, bir dokunuş, karalama ya da yazılı tarifle bir nesnenin sınırlarını buluyor; yalnızca o nesneyi değiştirirken sahnenin geri kalanını olduğu gibi bırakıyor. Düz bir görseli arka plan, nesneler ve yazı olarak ayrı katmanlara ayırabiliyor, bir nesneyi belirli bir renk koduyla boyayabiliyor ve arka planı şeffaf yapabiliyor.",
+    "Google'a göre model dünya genelinde açılıyor; Gemini uygulamasında, Google Arama'da ve Gemini Notebook'ta deneyebilirsin. Bazı ek özellikler Google AI Pro ve Ultra aboneleri için. Bazı ürünlerde 18 yaş sınırı var.",
+    "Nano Banana 3 ile üretilen ya da düzenlenen her görselde görünmez SynthID filigranı ve C2PA içerik bilgisi bulunuyor. Bir görselin kaynağını Gemini uygulamasında, Google Arama'da ya da Chrome'daki Gemini'de kontrol edebilirsin."
+   ],
+   "sources": [
+    {
+     "title": "Google: Nano Banana 3 brings precise creative control to your images",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    }
+   ]
+  },
+  {
+   "slug": "fazil-say-yapay-zeka-muzik-yasak",
+   "asset": "3-carsamba-fazil-say-yapay-zeka-muzik",
+   "publish": "2026-12-16T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Türkiye",
+   "title": "Fazıl Say: Yapay zekâ müziği tamamen yasaklanmalı",
+   "summary": "Ünlü piyanist, telif ödenmediği için bir otelde yapay zekâ müziği çalındığını anlatarak bu müziklerin yasaklanmasını istedi. YouTube da bu tür şarkıları abonelik ödemelerinden çıkarıyor.",
+   "body": [
+    "Fazıl Say, Instagram paylaşımında Uzak Doğu turnesinde kaldığı bir otelde sürekli yapay zekâ müziği çalındığını anlattı. Otel yönetimi ona, insan piyanistlerin kayıtları için telif ödendiğini, yapay zekâ müziği içinse ödenmediğini söylemiş. Say, yapay zekâ müziklerinin tamamen yasaklanması gerektiğini ve bunun insan emeğine ve ruhuna haksızlık olduğunu söyledi.",
+    "YouTube da 4 Aralık'ta tamamen yapay zekâyla üretilen şarkıları müzik aboneliği ödemelerinden çıkardığını duyurdu; böylece abonelik gelirinin daha büyük kısmı insan sanatçılara kalacak. YouTube ayrıca sanatçıların seslerini taklit eden şarkıları tespit edip sanatçıya bildiren bir araç sunmaya başladı.",
+    "Yapay zekâ müziğinin sınırları ve telif meselesi, müzik dünyasında tartışılmaya devam ediyor."
+   ],
+   "sources": [
+    {
+     "title": "DonanımHaber: Fazıl Say, yapay zekâ ile üretilen müzikler yasaklanmalı",
+     "url": "https://www.donanimhaber.com/fazil-say-yapay-zeka-ile-uretilen-muzikler-yasaklanmali--213606"
+    },
+    {
+     "title": "YouTube: Protecting artists in the age of AI music",
+     "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+    }
+   ]
+  },
+  {
+   "slug": "claude-cuce-gezegen-adayi",
+   "asset": "4-persembe-cuce-gezegen-adayi",
+   "publish": "2026-12-17T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Bilim",
+   "title": "Yapay zekâ açık teleskop verisinde 5 saatte cüce gezegen adayı buldu",
+   "summary": "Toronto Üniversitesi'nden bir doktora öğrencisi, Claude'a verdiği tek bir komutla 700–900 km çapında bir cüce gezegen adayı buldu.",
+   "body": [
+    "Anthropic'in 8 Aralık'ta yayımladığı yazıda, Toronto Üniversitesi'nde astrofizik doktorası yapan Nolan Koblischke, Claude'a tek bir komutla gezegen aratmayı anlatıyor. Claude kendi arama yazılımını yazdı, TESS, ZTF, Pan-STARRS ve Subaru gibi teleskopların herkese açık arşiv görüntülerini taradı ve beş saatten kısa sürede bir aday buldu.",
+    "Cismin çapı, yüzeyinin ne kadar yansıtıcı olduğuna göre 700 ile 900 kilometre arasında; Plüton'un yaklaşık üçte biri büyüklüğünde. Bir MIT ekibi aynı cismi bağımsız olarak bulmuş ve TESS TNO-2 adını vermişti; Koblischke bu çalışmaya ortak yazar olarak katıldı.",
+    "Bulgular uzmanlarca kontrol edildi ve ölçümler Küçük Gezegen Merkezi'ne gönderildi. Cisim şimdilik resmi olarak tanınmış bir cüce gezegen değil, aday."
+   ],
+   "sources": [
+    {
+     "title": "Anthropic: A new dwarf planet candidate hidden in public data",
+     "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    }
+   ]
+  },
+  {
+   "slug": "gpt-6-3-astra-ses-video",
+   "asset": "5-cuma-gpt-63-astra",
+   "publish": "2026-12-18T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Modeller",
+   "title": "GPT-6.3 Astra sesi ve videoyu doğrudan anlıyor",
+   "summary": "OpenAI'ın yeni modeli sesi ve hareketi doğrudan algılayabiliyor. Şimdilik ChatGPT'nin ücretli planlarında.",
+   "body": [
+    "OpenAI 11 Aralık'ta GPT-6.3 Astra'yı tanıttı. Şirkete göre model ilk kez sesi ve hareketi doğrudan algılayabiliyor: sesi metne çevirmeden kendi işliyor, video karelerini birlikte kodluyor. Ses ve video anlama ChatGPT ve Codex'te kullanılabiliyor.",
+    "Model ChatGPT ve Codex'te Plus, Pro, Business, Edu ve Enterprise kullanıcılarına açılıyor; ücretsiz plan listede yok. OpenAI, Plus, Pro ve Business kullanıcıları için kullanım hakkını önceki modele göre üç katına çıkardığını söylüyor.",
+    "OpenAI kendi Hazırlık Çerçevesi'nde modeli siber güvenlik açısından kritik, biyolojik-kimyasal riskler ve yapay zekânın kendini geliştirmesi açısından yüksek risk seviyesinde değerlendirdi."
+   ],
+   "sources": [
+    {
+     "title": "OpenAI: Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+     "title": "CNBC: OpenAI announces GPT-6.3 Astra",
+     "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+    }
+   ]
+  },
+  {
+   "slug": "android-auto-gemini-e-posta",
+   "asset": "6-cumartesi-android-auto-gemini",
+   "publish": "2026-12-19T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Araçlar",
+   "title": "Android Auto'da Gemini artık e-postalarını okuyor",
+   "summary": "Google'a göre Android Auto'daki Gemini gelen kutunu kontrol edip e-postaları özetleyebiliyor ve takvim etkinliklerini sesle erteleyebiliyor.",
+   "body": [
+    "Google'ın Aralık Android güncellemesine göre Android Auto'daki Gemini'ye artık gelen kutunu kontrol etmesini, e-postaları özetlemesini, yıldızlamasını ve takvim etkinliklerini ertelemesini sesle söyleyebiliyorsun.",
+    "Özellik, Android Auto ve Gemini'nin desteklendiği ülkelerde ve Android 11 ya da üstü sürümlerde kullanılabiliyor.",
+    "Sürüş sırasında ekrana bakmadan sesle yönetmek için tasarlanmış olsa da yol güvenliği her zaman önce gelir."
+   ],
+   "sources": [
+    {
+     "title": "Google: December Android Drop",
+     "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/"
+    }
+   ]
+  },
+  {
+   "slug": "waymo-swiss-re-kaza-analizi",
+   "asset": "7-pazar-waymo-swiss-re",
+   "publish": "2026-12-20T18:00:00+03:00",
+   "youtube": "",
+   "tag": "Araştırma",
+   "title": "Swiss Re analizi: Waymo'nun sürücüsüz araçlarında çok daha az kaza talebi",
+   "summary": "220,7 milyon millik sürücüsüz yolculukta yaralanmalı kaza talepleri insan sürücülere göre %95,2, maddi hasar talepleri %93,7 daha düşük çıktı.",
+   "body": [
+    "Waymo'nun 10 Aralık'ta paylaştığı yazıya göre sigorta şirketi Swiss Re, Waymo'nun 2019 başından Mart 2026'ya kadar beş ABD şehrinde yaptığı 220,7 milyon millik tamamen sürücüsüz yolculuğu inceledi.",
+    "Waymo'nun aktardığına göre yaralanmalı kaza sorumluluk talepleri, aynı posta kodlarındaki insan sürücülere göre %95,2; maddi hasar talepleri %93,7 daha düşük. En yeni ve sürüş destek sistemli araçlarla karşılaştırıldığında da fark yüzde 90'ın üzerinde kalıyor.",
+    "Önemli bir not: Waymo yalnızca şehir içinde yol alırken insan sürücü verisi otoyolları da içeriyor. Rakamlar Waymo'nun Swiss Re çalışmasını aktarımı."
+   ],
+   "sources": [
+    {
+     "title": "Waymo: New Swiss Re Study Shows Waymo's Safety Advantage at Commercial Scale",
+     "url": "https://waymo.com/blog/2026/12/swissre220milestudy/"
     }
    ]
   }
